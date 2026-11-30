@@ -1,0 +1,1 @@
+print("hello em co khoe khong")
