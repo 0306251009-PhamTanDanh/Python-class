@@ -1,0 +1,4 @@
+day = float(input("Đáy: "))
+chieu_cao = float(input("Chiều cao: "))
+dien_tich = day * chieu_cao / 2
+print(dien_tich)
