@@ -8,6 +8,6 @@ try:
 except Exception:
     print("loi")
 else:
-    if(la_hinh_thang(a,b,c)):
-        tinh_hinh_thang(a,b,c)
-        tinh_chi_phi( chu_vi, dien_tich, gia_vien=40000, gia_gach=90000)
+    if(hinh_hoc.la_hinh_thang(a,b,c)):
+        chu_vi, dien_tich =hinh_hoc.tinh_hinh_thang(a,b,c)
+        hinh_hoc.tinh_chi_phi( chu_vi, dien_tich, gia_vien=40000, gia_gach=90000)
