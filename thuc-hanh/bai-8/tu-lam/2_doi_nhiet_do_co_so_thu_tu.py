@@ -1,5 +1,5 @@
 
 n = int(input("nhap nhiet do C: ")) 
-c = range(0,n*5, 5)
-for stt, f in enumerate(map(c:c*9/5+32),, start=1):
+do_f = map(lambda c: c*9 / 5+32, range(0, n*5,5))
+for stt, f in enumerate(do_f, start=1):
     print(stt, f)
